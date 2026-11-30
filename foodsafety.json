@@ -1,5 +1,16 @@
 [
  {
+  "date": "2026-12-01",
+  "title": "紐約起司廠 26 天內兩度回收:先大腸桿菌、再李斯特菌",
+  "source": "美國 FDA 公司公告",
+  "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/family-farmstead-dairy-announces-recall-all-cheddar-cheese-products-because-possible-health-risk",
+  "happened": "紐約 Family Farmstead Dairy 生乳切達起司 10/15 因疑含大腸桿菌回收,11/10 又因疑含李斯特菌,擴大回收 10/16/27 前所有批號。",
+  "cause": "公告未說明污染來源、發現方式及有無患者;僅知兩次為不同病原,且第二次公告稱是接續第一次回收。",
+  "req": "ISO 22000/FSSC 22000 要求不符合事項須做矯正措施並驗證有效,並依追溯與回收程序快速界定範圍。",
+  "guard": "矯正措施結案前要有驗證證據,如環境採樣、同類產品加驗;範圍評估納入同線同原料,不只處理被點名那批。",
+  "q": "上次異常結案後,我們有沒有加驗同線其他品項再放行?"
+ },
+ {
   "date": "2026-11-24",
   "title": "植物冰品被官方抽驗驗出花生:標籤沒寫,兩款冰品回收",
   "source": "加拿大食品檢驗署 CFIA",
