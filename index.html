@@ -1356,9 +1356,9 @@ function mcProg(o){
     body=nkeys.length?`<div class="mc-h"><h3>我的筆記</h3><button type="button" class="pg-copy" data-act="notecopyall">全部複製</button></div>${L}`
       :`<div class="mc-card"><span class="mc-img sm"><span class="mc-big">還沒有<b>筆記</b></span><span class="mc-sub2">每關最後的「想一想」寫下的內容會出現在這裡</span></span></div>`;
   } else {
-    const nu=nextUnfinished(), w=nu?nu.w:WEEKS, k=weekDone(w);
+    const nu=nextUnfinished(), w=nu?(nu.w||1):WEEKS, k=weekDone(w);  /* nu.w＝0 是職務開場，畫面算在第 1 週 */
     const stg=STEPN.map((t,i)=>{ const ok=!!done[lid(w,i)]; return `<span class="${ok?"ok":nu&&i===nu.d?"now":""}"><i>${ok?"✓":i+1}</i>${t}</span>`; }).join("");
-    const big=`<button type="button" class="mc-card" data-act="gotoday"><span class="mc-img"><span class="mc-rib">本週進度</span><span class="mc-big">第<b>${w}</b>週</span><span class="mc-stg">${stg}</span></span><span class="mc-txt"><b>${esc(D.weeks[role][w-1])}</b><span>${k}／5 關${nu?`・下一關：${STEPN[nu.d]}・點一下繼續上課`:"・全部完成"}</span></span></button>`;
+    const big=`<button type="button" class="mc-card" data-act="gotoday"><span class="mc-img"><span class="mc-rib">本週進度</span><span class="mc-big">第<b>${w}</b>週</span><span class="mc-stg">${stg}</span></span><span class="mc-txt"><b>${esc(D.weeks[role][w-1])}</b><span>${k}／5 關${!nu?"・全部完成":nu.w===0?"・先看職務開場・點一下開始":`・下一關：${STEPN[nu.d]}・點一下繼續上課`}</span></span></button>`;
     const wk=Array.from({length:WEEKS},(_,i)=>{ const x=i+1, q=weekDone(x); return `<button type="button" class="mc-mini wk ${q===5?"full":q?"part":"none"}" data-act="mcweek" data-w="${x}"><span class="mc-ring" style="--p:${q*20}"><b>${q}/5</b></span><b>W${x}・${esc(D.weeks[role][i])}</b><span>${q===5?"完成":q?"進行中":"未開始"}</span></button>`; }).join("");
     const A=(typeof window.isleAreaHTML==="function")?window.isleAreaHTML():null;
     const area=A?`<button type="button" class="mc-card" data-isle="openarea"><span class="mc-img mc-area">${A.svg.replace("<svg ","<svg preserveAspectRatio=\"xMidYMid slice\" ")}<span class="mc-rib">我的園區</span></span><span class="mc-txt"><b>已蓋好 ${A.built}／16 棟${A.trees?`・樹 ${A.trees} 棵`:""}</b><span>點開看全區與里程碑</span></span></button>`:"";
