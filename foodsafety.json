@@ -1,5 +1,19 @@
 [
  {
+  "date": "2026-12-29",
+  "title": "員工發現罐子封口破損,整批醬品全數回收",
+  "source": "美國 FDA 公司公告",
+  "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/ballerina-farm-issues-voluntary-recall-tomato-relish-and-chunky-pear-apple-sauce-because-possible",
+  "happened": "美國猶他州 Ballerina Farm 12/24 自願回收番茄醬與梨蘋果醬,擔心可能含肉毒桿菌;兩家門市販售,尚無人生病。",
+  "cause": "員工發現部分罐子封口破損或受損,公司已停售並調查中;更深的製程原因,來源未說明。",
+  "req": "ISO 22000/FSSC 22000 要求對這類危害做分析並建立管制,不合格品要能隔離、追溯、回收。",
+  "guard": "灌裝後固定頻率檢查封口(真空按壓、蓋面外觀),異常罐依批號隔離;出貨前確認批號能對到灌裝時段。",
+  "q": "發現封口異常罐時,誰負責隔離?批號能對到哪個灌裝時段?",
+  "haz": "微生物",
+  "prod": "其他食品",
+  "country": "美國"
+ },
+ {
   "date": "2026-12-22",
   "title": "法國果醬名牌優格:一件客訴,觸發全法召回",
   "source": "法國 Rappel Conso(官方召回平台)",
